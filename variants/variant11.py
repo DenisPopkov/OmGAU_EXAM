@@ -1,3 +1,8 @@
+"""
+Вариант 11
+Дана строка. Подсчитать самую длинную последовательность подряд идущих букв «н». Преобразовать ее, заменив точками все восклицательные знаки.
+"""
+
 def longest_n_and_replace_exclamations(text):
     max_count = 0
     current = 0
@@ -14,6 +19,6 @@ def longest_n_and_replace_exclamations(text):
 
 if __name__ == "__main__":
     s = input()
-    max_n, new_s = longest_n_and_replace_exclamations(s)
+    max_n, result = longest_n_and_replace_exclamations(s)
     print(max_n)
-    print(new_s)
+    print(result)

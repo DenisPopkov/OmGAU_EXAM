@@ -1,3 +1,8 @@
+"""
+Вариант 2
+В строке заменить все двоеточия (:) знаком процента (%). Подсчитать количество замен.
+"""
+
 def replace_colons_with_percent(text):
     count = text.count(":")
     new_text = text.replace(":", "%")
@@ -6,6 +11,6 @@ def replace_colons_with_percent(text):
 
 if __name__ == "__main__":
     s = input()
-    new_text, count = replace_colons_with_percent(s)
-    print(new_text)
-    print(count)
+    result, replacements = replace_colons_with_percent(s)
+    print(result)
+    print(replacements)

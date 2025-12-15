@@ -1,3 +1,8 @@
+"""
+Вариант 12
+Дана строка. Вывести все слова, оканчивающиеся на букву "я".
+"""
+
 def words_ending_with_ya(text):
     words = text.split()
     result = []

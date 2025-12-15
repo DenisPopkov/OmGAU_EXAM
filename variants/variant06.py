@@ -1,3 +1,8 @@
+"""
+Вариант 6
+В строке удалить все буквы "а" и подсчитать количество удаленных символов.
+"""
+
 def remove_a(text):
     count = text.count("а")
     new_text = text.replace("а", "")
@@ -6,6 +11,6 @@ def remove_a(text):
 
 if __name__ == "__main__":
     s = input()
-    new_text, count = remove_a(s)
-    print(new_text)
-    print(count)
+    result, removed_count = remove_a(s)
+    print(result)
+    print(removed_count)

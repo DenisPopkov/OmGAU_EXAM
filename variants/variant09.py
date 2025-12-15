@@ -1,3 +1,8 @@
+"""
+Вариант 9
+Определить, сколько раз в тексте встречается заданное слово.
+"""
+
 def count_word_occurrences(text, word):
     words = text.split()
     count = 0
@@ -10,4 +15,5 @@ def count_word_occurrences(text, word):
 if __name__ == "__main__":
     text = input()
     word = input()
-    print(count_word_occurrences(text, word))
+    occurrences = count_word_occurrences(text, word)
+    print(occurrences)
