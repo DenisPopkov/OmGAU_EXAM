@@ -3,14 +3,7 @@
 Дана строка-предложение на английском языке. Преобразовать строку так, чтобы каждое слово начиналось с заглавной буквы.
 """
 
-def capitalize_each_word(text):
-    words = text.split()
-    result = []
-    for w in words:
-        result.append(w.capitalize())
-    return " ".join(result)
+text = input("Введите английское предложение: ")
 
-
-if __name__ == "__main__":
-    s = input()
-    print(capitalize_each_word(s))
+result = text.title()
+print("Предложение с заглавной буквы у каждого слова:", result)

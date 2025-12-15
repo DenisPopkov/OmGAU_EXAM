@@ -3,10 +3,7 @@
 Дана строка текста. Подсчитать количество букв «т» в строке.
 """
 
-def count_t(text):
-    return text.count("т")
+text = input("Введите строку: ")
 
-
-if __name__ == "__main__":
-    s = input()
-    print(count_t(s))
+t_count = text.count("т")
+print("Количество букв 'т' в строке:", t_count)

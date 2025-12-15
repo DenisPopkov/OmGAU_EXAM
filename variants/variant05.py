@@ -3,10 +3,6 @@
 В строке заменить все заглавные буквы строчными.
 """
 
-def to_lowercase(text):
-    return text.lower()
+text = input("Введите строку с заглавными буквами: ")
 
-
-if __name__ == "__main__":
-    s = input()
-    print(to_lowercase(s))
+print("Строка в нижнем регистре:", text.lower())

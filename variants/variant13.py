@@ -1,16 +1,13 @@
 """
 Вариант 13
-Дана строка символов, среди которых есть одна открывающаяся и одна закрывающаяся скобки. Вывести на экран все символы, расположенные внутри этих скобок.
+Дана строка символов, среди которых есть одна открывающаяся и одна закрывающаяся скобки.
+Вывести на экран все символы, расположенные внутри этих скобок.
 """
 
-def inside_parentheses(text):
-    start = text.find("(")
-    end = text.find(")")
-    if start != -1 and end != -1 and start < end:
-        return text[start + 1:end]
-    return ""
+text = input("Введите строку со скобками: ")
 
+open_index = text.index("(") + 1
+close_index = text.index(")")
+inside = text[open_index:close_index]
 
-if __name__ == "__main__":
-    s = input()
-    print(inside_parentheses(s))
+print("Символы внутри скобок:", inside)

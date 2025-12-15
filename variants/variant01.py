@@ -3,15 +3,12 @@
 Дана строка, содержащая русскоязычный текст. Найти количество слов, начинающихся с буквы "е".
 """
 
-def count_words_starting_with_e(text):
-    words = text.split()
-    result = 0
-    for w in words:
-        if w.lower().startswith("е"):
-            result += 1
-    return result
+text = input("Введите строку с русским текстом: ")
 
+words = text.split()
+count_e = 0
+for word in words:
+    if word.lower().startswith("е"):
+        count_e += 1
 
-if __name__ == "__main__":
-    s = input()
-    print(count_words_starting_with_e(s))
+print("Количество слов, начинающихся с буквы 'е':", count_e)

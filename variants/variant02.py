@@ -3,14 +3,10 @@
 В строке заменить все двоеточия (:) знаком процента (%). Подсчитать количество замен.
 """
 
-def replace_colons_with_percent(text):
-    count = text.count(":")
-    new_text = text.replace(":", "%")
-    return new_text, count
+text = input("Введите строку с двоеточиями: ")
+colon_count = text.count(":")
 
+new_text = text.replace(":", "%")
 
-if __name__ == "__main__":
-    s = input()
-    result, replacements = replace_colons_with_percent(s)
-    print(result)
-    print(replacements)
+print("Результат замены:", new_text)
+print("Количество замен двоеточий:", colon_count)

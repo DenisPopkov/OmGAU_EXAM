@@ -3,16 +3,11 @@
 В строке заменить букву(а) буквой (о). Подсчитать количество замен. Подсчитать, сколько символов в строке.
 """
 
-def replace_a_with_o(text):
-    count = text.count("а")
-    new_text = text.replace("а", "о")
-    length = len(new_text)
-    return new_text, count, length
+text = input("Введите строку: ")
+a_count = text.count("а")
 
+new_text = text.replace("а", "о")
 
-if __name__ == "__main__":
-    s = input()
-    result, replacements, length = replace_a_with_o(s)
-    print(result)
-    print(replacements)
-    print(length)
+print("Строка после замены 'а' на 'о':", new_text)
+print("Количество замен:", a_count)
+print("Количество символов в новой строке:", len(new_text))

@@ -1,24 +1,23 @@
 """
 Вариант 11
-Дана строка. Подсчитать самую длинную последовательность подряд идущих букв «н». Преобразовать ее, заменив точками все восклицательные знаки.
+Дана строка. Подсчитать самую длинную последовательность подряд идущих букв «н».
+Преобразовать ее, заменив точками все восклицательные знаки.
 """
 
-def longest_n_and_replace_exclamations(text):
-    max_count = 0
-    current = 0
-    for ch in text:
-        if ch == "н":
-            current += 1
-            if current > max_count:
-                max_count = current
-        else:
-            current = 0
-    new_text = text.replace("!", ".")
-    return max_count, new_text
 
+text = input("Введите строку: ")
+max_sequence_length = 0
+current_sequence_length = 0
 
-if __name__ == "__main__":
-    s = input()
-    max_n, result = longest_n_and_replace_exclamations(s)
-    print(max_n)
-    print(result)
+for char in text:
+    if char == "н":
+        current_sequence_length += 1
+        if current_sequence_length > max_sequence_length:
+            max_sequence_length = current_sequence_length
+    else:
+        current_sequence_length = 0
+
+new_text = text.replace("!", ".")
+
+print("Самая длинная последовательность букв 'н':", max_sequence_length)
+print("Строка после замены '!' на '.':", new_text)

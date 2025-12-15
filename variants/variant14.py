@@ -3,16 +3,10 @@
 Дана строка. Вывести все слова, начинающиеся на букву "а" и слова оканчивающиеся на букву "я".
 """
 
-def words_starting_a_or_ending_ya(text):
-    words = text.split()
-    result = []
-    for w in words:
-        if w.startswith("а") or w.endswith("я"):
-            result.append(w)
-    return result
+text = input("Введите строку: ")
+words = text.split()
 
-
-if __name__ == "__main__":
-    s = input()
-    for word in words_starting_a_or_ending_ya(s):
+print("Слова, начинающиеся на 'а' или оканчивающиеся на 'я':")
+for word in words:
+    if word.startswith("а") or word.endswith("я"):
         print(word)

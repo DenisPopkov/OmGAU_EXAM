@@ -3,16 +3,11 @@
 Дана строка. Вывести все слова, оканчивающиеся на букву "я".
 """
 
-def words_ending_with_ya(text):
-    words = text.split()
-    result = []
-    for w in words:
-        if w.endswith("я"):
-            result.append(w)
-    return result
+text = input("Введите строку: ")
 
+words = text.split()
 
-if __name__ == "__main__":
-    s = input()
-    for word in words_ending_with_ya(s):
+print("Слова, оканчивающиеся на 'я':")
+for word in words:
+    if word.endswith("я"):
         print(word)
